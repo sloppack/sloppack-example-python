@@ -1,4 +1,4 @@
-# Moon Choir
+# Demo · Moon Choir
 
 Crescents in a circular score. A small interactive python example in the [sloppack](https://sloppack.github.io/) art series.
 

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoPython</id>
+  <name>Demo · Moon Choir</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>Python · Crescents in a circular score</summary>
+  <summary xml:lang="de">Python · Mondsicheln in einer kreisförmigen Partitur</summary>
+  <summary xml:lang="es">Python · Lunas crecientes en una partitura circular</summary>
+  <summary xml:lang="fr">Python · Des croissants de lune en partition circulaire</summary>
+  <description>
+    <p>Explore this Python demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit Python im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de Python en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo Python dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-python/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Moon Choir · Python</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-python/5e40fbd46a46038ea9f77707f863ba7c83edd0a7/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>
