@@ -1,5 +1,7 @@
 # Demo · Moon Choir
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-python/)
+
 Crescents in a circular score. A small interactive python example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-python/) · Move **Phase** and save a standalone SVG print.
