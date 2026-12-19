@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Moon Choir
+Comment=Interactive Python art demo from sloppack
+Exec=io.github.sloppack.DemoPython
+Icon=io.github.sloppack.DemoPython
+Categories=Graphics;
+Terminal=false
